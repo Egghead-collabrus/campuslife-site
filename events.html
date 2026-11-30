@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>КампусЛайф — Афиша мероприятий</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">КампусЛайф</a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="index.html" class="nav-link">Главная</a>
+        <a href="events.html" class="nav-link active">Афиша</a>
+        <a href="about.html" class="nav-link">О клубе</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <h1>Афиша мероприятий</h1>
+
+    <section class="controls" aria-label="Поиск и фильтрация мероприятий">
+      <div class="search-box">
+        <label for="search-input" class="visually-hidden">Поиск по мероприятиям</label>
+        <input 
+          type="text" 
+          id="search-input" 
+          class="search-input" 
+          placeholder="Введите название или описание..."
+        >
+      </div>
+
+      <div class="filter-group" role="group" aria-label="Фильтр по категориям">
+        <button type="button" class="filter-btn active" data-category="Все">Все</button>
+        <button type="button" class="filter-btn" data-category="Наука">Наука</button>
+        <button type="button" class="filter-btn" data-category="Спорт">Спорт</button>
+        <button type="button" class="filter-btn" data-category="Творчество">Творчество</button>
+      </div>
+    </section>
+
+    <p id="events-counter" class="events-counter">Найдено мероприятий: 6</p>
+
+    <div id="events-grid" class="events-grid"></div>
+
+    <div id="empty-state" class="empty-state hidden">
+      <p>Мероприятий по вашему запросу не найдено</p>
+      <button type="button" id="reset-btn" class="btn btn-primary">Сбросить фильтры</button>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Учебный проект по информатике • Студенческий клуб «КампусЛайф», 2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
